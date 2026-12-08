@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/andy/Trials/Log-Ins",
+  "configFile": null,
+  "mode": "development",
+  "pid": 28696,
+  "startTime": "linux:1796664304:4284935",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
